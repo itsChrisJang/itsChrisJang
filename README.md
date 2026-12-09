@@ -41,8 +41,9 @@ These are my intended graduate research and learning areas, aligned with Prof. S
 | Institution | Program | Period |
 | --- | --- | --- |
 | **Dongguk University** | Incoming graduate student · Prospective advisor: Prof. Sojung Kim | Mar 2027 (expected) |
-| **Hanyang University** | Master’s program in Computer Engineering · Graduate School of Engineering | Entered Sep 2025 |
+| **Hanyang University** | Master’s program in Computer Engineering (Incomplete) · Graduate School of Engineering | Entered Sep 2025 |
 | **Dongyang Mirae University** | Bachelor’s degree in Computer Software Engineering · Advanced major program | Mar 2023 – Feb 2024 |
+| **Yong In University** | Golf (undergraduate studies) · Incomplete | |
 
 ## Experience
 
