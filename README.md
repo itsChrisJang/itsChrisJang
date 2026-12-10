@@ -4,7 +4,7 @@
 
 I build and operate backend systems.
 
-**Dongguk University · Graduate studies in Industrial and Systems Engineering · March 2027**
+**Dongguk University · Master’s program · Industrial and Systems Engineering · March 2027**
 
 [Prof. Sojung Kim](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
 
@@ -17,7 +17,7 @@ My research interests center on modeling complex systems and using simulation an
 
 안녕하세요, 백엔드 서비스를 개발·운영해 온 **장준환 (Chris)**입니다.
 
-**동국대학교 대학원 · 산업시스템공학과 · 2027년 3월**
+**동국대학교 · 석사 과정 · 산업시스템공학과 · 2027년 3월**
 
 김소정 교수 · **시뮬레이션 기반 최적화 연구실**
 
@@ -48,7 +48,7 @@ These are my intended graduate research and learning areas, aligned with Prof. S
 
 | Institution | Program | Status | Period |
 | --- | --- | --- | --- |
-| **Dongguk University** | Graduate studies · Industrial and Systems Engineering | | 2027.03 |
+| **Dongguk University** | Master’s program · Industrial and Systems Engineering | | 2027.03 |
 | **Hanyang University** | Master’s program · Computer Engineering | Incomplete | 2025.09 (entry) |
 | **Dongyang Mirae University** | Bachelor’s program · Computer Software Engineering | Graduated | 2023.03 – 2024.02 |
 | **Yong In University** | Bachelor’s program · Golf | Incomplete | |
