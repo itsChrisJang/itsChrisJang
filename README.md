@@ -2,7 +2,11 @@
 
 **Software engineering → Digital twins, simulation & optimization**
 
-I build and operate backend systems, and I am preparing to begin graduate study at **Dongguk University in March 2027**, with [Prof. Sojung Kim](https://sites.google.com/site/sojungk8/) in the **Simulation-Based Optimization Laboratory**.
+I build and operate backend systems.
+
+**Dongguk University · Graduate studies in Industrial and Systems Engineering · March 2027**
+
+[Prof. Sojung Kim](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
 
 My research interests center on modeling complex systems and using simulation and optimization to support better decisions. I bring industry experience in event-driven services, data consistency, and performance evaluation.
 
@@ -11,7 +15,11 @@ My research interests center on modeling complex systems and using simulation an
 <details>
 <summary><strong>한국어 소개</strong></summary>
 
-안녕하세요, **장준환 (Chris)**입니다. 백엔드 서비스를 개발·운영해 왔으며, **2027년 3월 동국대학교 대학원 입학을 앞두고** 김소정 교수님의 **시뮬레이션 기반 최적화 연구실**에서 연구를 시작할 예정입니다.
+안녕하세요, 백엔드 서비스를 개발·운영해 온 **장준환 (Chris)**입니다.
+
+**동국대학교 대학원 · 산업시스템공학과 · 2027년 3월**
+
+김소정 교수 · **시뮬레이션 기반 최적화 연구실**
 
 디지털 트윈, 시뮬레이션, 최적화를 통해 복잡한 시스템을 이해하고 더 나은 의사결정을 지원하는 데 관심이 있습니다. 이벤트 기반 서비스, 데이터 정합성, 성능 개선의 실무 경험을 연구로 이어가고자 합니다.
 
@@ -40,7 +48,7 @@ These are my intended graduate research and learning areas, aligned with Prof. S
 
 | Institution | Program | Status | Period |
 | --- | --- | --- | --- |
-| **Dongguk University** | Graduate studies | Incoming | 2027.03 (expected) |
+| **Dongguk University** | Graduate studies · Industrial and Systems Engineering | | 2027.03 |
 | **Hanyang University** | Master’s program · Computer Engineering | Incomplete | 2025.09 (entry) |
 | **Dongyang Mirae University** | Bachelor’s program · Computer Software Engineering | Graduated | 2023.03 – 2024.02 |
 | **Yong In University** | Bachelor’s program · Golf | Incomplete | |
