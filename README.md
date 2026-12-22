@@ -1,17 +1,21 @@
 # Junhwan (Chris) Jang
 
-I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
+**If order volume doubled, where would the first bottleneck appear?**
 
-I previously built backend services for e-commerce and CRM platforms.
+I want to use digital twins and simulation to test how changes in staffing and equipment could prevent delays. In March 2027, I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
+
+As a backend engineer, I cut average response time by **27%** on an e-commerce site using Redis caching.
 
 [Website](https://itschrisjang.github.io/) · [CV](https://itschrisjang.github.io/cv/) · [Publications](https://itschrisjang.github.io/publications/) · [Writing & Talks](https://itschrisjang.github.io/writing/) · [Email](mailto:qiiopasd1@gmail.com)
 
 <details>
 <summary><strong>한국어 소개</strong></summary>
 
-2027년 3월 **동국대학교 산업시스템공학과**에서 석사과정을 시작합니다. [김소정 교수님의 연구실](https://sites.google.com/site/sojungk8/)에서 디지털 트윈과 시뮬레이션 기반 최적화를 연구할 계획입니다.
+**주문이 두 배로 늘면 어디서부터 밀릴까요?**
 
-이전에는 온라인 쇼핑몰과 CRM 서비스의 백엔드를 개발했습니다.
+디지털 트윈과 시뮬레이션으로 병목을 예측하고, 인력과 설비를 어떻게 배치하면 지연을 줄일 수 있을지 연구하고 싶습니다. 2027년 3월 **동국대학교 산업시스템공학과** [김소정 교수님 연구실](https://sites.google.com/site/sojungk8/)에서 석사과정을 시작합니다.
+
+백엔드 개발자로 일하며 온라인 쇼핑몰에 Redis 캐시를 적용해 평균 응답 시간을 **27%** 줄였습니다.
 
 [한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표와 기술 글](https://itschrisjang.github.io/ko/writing/)
 
@@ -41,7 +45,7 @@ I previously built backend services for e-commerce and CRM platforms.
 | **Dongguk University** | Master’s program · Industrial and Systems Engineering | | 2027.03 |
 | **Hanyang University** | Master’s program · Computer Engineering | Incomplete | 2025.09 (entry) |
 | **Dongyang Mirae University** | Bachelor’s program · Computer Software Engineering | Graduated | 2023.03 – 2024.02 |
-| **Yong In University** | Bachelor’s program · Golf | Incomplete | |
+| **Yong In University** | Bachelor’s program · Golf major (Division of Golf) | Incomplete | |
 
 
 ## Experience
@@ -50,8 +54,8 @@ I previously built backend services for e-commerce and CRM platforms.
 | --- | --- | --- |
 | **TONYMOLY** | Commerce services, caching, concurrency control and query optimization | Mar 2024 – Jan 2026 |
 | **Blumn AI** | Kakao FriendTalk campaigns and Cafe24 data integration | Feb 2023 – Mar 2024 |
-| **Mesh Korea (Vroong)** | Delivery and fulfillment backend services | Sep 2022 – Oct 2022 |
-| **F1 Tech Systems** | Systems integration and platform backend development | Nov 2020 – Jul 2022 |
+| **Mesh Korea (Vroong)** | Automated warehouse inventory checks | Sep 2022 – Oct 2022 |
+| **F1 Tech Systems** | HR system migration and electronic approvals | Nov 2020 – Jul 2022 |
 
 [Experience, responsibilities & outcomes →](https://itschrisjang.github.io/experience/)
 
