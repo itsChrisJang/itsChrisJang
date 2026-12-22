@@ -2,7 +2,7 @@
 
 I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
 
-I previously built backend services for e-commerce and messaging platforms.
+I previously built backend services for e-commerce and CRM platforms.
 
 [Website](https://itschrisjang.github.io/) · [CV](https://itschrisjang.github.io/cv/) · [Publications](https://itschrisjang.github.io/publications/) · [Writing & Talks](https://itschrisjang.github.io/writing/) · [Email](mailto:qiiopasd1@gmail.com)
 
@@ -11,7 +11,7 @@ I previously built backend services for e-commerce and messaging platforms.
 
 2027년 3월 **동국대학교 산업시스템공학과**에서 석사과정을 시작합니다. [김소정 교수님의 연구실](https://sites.google.com/site/sojungk8/)에서 디지털 트윈과 시뮬레이션 기반 최적화를 연구할 계획입니다.
 
-이전에는 온라인 쇼핑몰과 메시징 서비스의 백엔드를 개발했습니다.
+이전에는 온라인 쇼핑몰과 CRM 서비스의 백엔드를 개발했습니다.
 
 [한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표와 기술 글](https://itschrisjang.github.io/ko/writing/)
 
@@ -49,7 +49,7 @@ I previously built backend services for e-commerce and messaging platforms.
 | Organization | Focus | Period |
 | --- | --- | --- |
 | **TONYMOLY** | Commerce services, caching, concurrency control and query optimization | Mar 2024 – Jan 2026 |
-| **Blumn AI** | Messaging and chatbot platforms, webhooks and reactive services | Feb 2023 – Mar 2024 |
+| **Blumn AI** | Kakao FriendTalk campaigns and Cafe24 data integration | Feb 2023 – Mar 2024 |
 | **Mesh Korea (Vroong)** | Delivery and fulfillment backend services | Sep 2022 – Oct 2022 |
 | **F1 Tech Systems** | Systems integration and platform backend development | Nov 2020 – Jul 2022 |
 
