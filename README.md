@@ -1,29 +1,19 @@
 # Junhwan (Chris) Jang
 
-**Software engineering → Digital twins, simulation & optimization**
+I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in March 2027. I plan to study digital twins and simulation-based optimization in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
 
-I build and operate backend systems.
-
-**Dongguk University · Master’s program · Industrial and Systems Engineering · March 2027**
-
-[Prof. Sojung Kim](https://sites.google.com/site/sojungk8/) · **Simulation-Based Optimization Laboratory**.
-
-My research interests center on modeling complex systems and using simulation and optimization to support better decisions. I bring industry experience in event-driven services, data consistency, and performance evaluation.
+I previously built backend services for e-commerce and messaging platforms.
 
 [Website](https://itschrisjang.github.io/) · [CV](https://itschrisjang.github.io/cv/) · [Publications](https://itschrisjang.github.io/publications/) · [Writing & Talks](https://itschrisjang.github.io/writing/) · [Email](mailto:qiiopasd1@gmail.com)
 
 <details>
 <summary><strong>한국어 소개</strong></summary>
 
-안녕하세요, 백엔드 서비스를 개발·운영해 온 **장준환 (Chris)**입니다.
+2027년 3월 **동국대학교 산업시스템공학과**에서 석사과정을 시작합니다. [김소정 교수님의 연구실](https://sites.google.com/site/sojungk8/)에서 디지털 트윈과 시뮬레이션 기반 최적화를 연구할 계획입니다.
 
-**동국대학교 · 석사 과정 · 산업시스템공학과 · 2027년 3월**
+이전에는 온라인 쇼핑몰과 메시징 서비스의 백엔드를 개발했습니다.
 
-김소정 교수 · **시뮬레이션 기반 최적화 연구실**
-
-디지털 트윈, 시뮬레이션, 최적화를 통해 복잡한 시스템을 이해하고 더 나은 의사결정을 지원하는 데 관심이 있습니다. 이벤트 기반 서비스, 데이터 정합성, 성능 개선의 실무 경험을 연구로 이어가고자 합니다.
-
-[한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표 및 글](https://itschrisjang.github.io/ko/writing/)
+[한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표와 기술 글](https://itschrisjang.github.io/ko/writing/)
 
 </details>
 
@@ -33,7 +23,7 @@ My research interests center on modeling complex systems and using simulation an
 - **Simulation** — agent-based modeling, discrete-event simulation, and system dynamics.
 - **Optimization** — simulation-based optimization and operations research for decisions under uncertainty.
 
-These are my intended graduate research and learning areas, aligned with Prof. Sojung Kim’s work. I plan to develop skills in model implementation, calibration, sensitivity analysis, and reproducible experiments.
+
 
 ## Engineering foundation
 
