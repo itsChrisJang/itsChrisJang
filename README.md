@@ -1,21 +1,17 @@
 # Junhwan (Chris) Jang
 
-**If order volume doubled, where would the first bottleneck appear?**
+I spent about five years building and running backend services, mostly in Java and Spring. My work ranged from e-commerce and CRM to logistics. I’ve also mentored backend developers through Codeit Sprint and spoken at SIPE about a concurrency issue I encountered in production.
 
-I want to use digital twins and simulation to test how changes in staffing and equipment could prevent delays. In March 2027, I’ll begin my master’s in Industrial and Systems Engineering at **Dongguk University** in [Prof. Sojung Kim’s lab](https://sites.google.com/site/sojungk8/).
-
-As a backend engineer, I cut average response time by **27%** on an e-commerce site using Redis caching.
+I’m now exploring how to use simulation and operations research to compare decisions under uncertainty, with a particular interest in supply chains.
 
 [Website](https://itschrisjang.github.io/) · [CV](https://itschrisjang.github.io/cv/) · [Publications](https://itschrisjang.github.io/publications/) · [Writing & Talks](https://itschrisjang.github.io/writing/) · [Email](mailto:qiiopasd1@gmail.com)
 
 <details>
 <summary><strong>한국어 소개</strong></summary>
 
-**주문이 두 배로 늘면 어디서부터 밀릴까요?**
+약 5년간 Java와 Spring을 중심으로 이커머스, CRM, 물류 서비스의 백엔드를 개발하고 운영했습니다. 코드잇 스프린트에서 백엔드 멘토로 활동했고, SIPE에서는 실제 서비스에서 겪은 동시성 문제와 해결 과정을 발표했습니다.
 
-디지털 트윈과 시뮬레이션으로 병목을 예측하고, 인력과 설비를 어떻게 배치하면 지연을 줄일 수 있을지 연구하고 싶습니다. 2027년 3월 **동국대학교 산업시스템공학과** [김소정 교수님 연구실](https://sites.google.com/site/sojungk8/)에서 석사과정을 시작합니다.
-
-백엔드 개발자로 일하며 온라인 쇼핑몰에 Redis 캐시를 적용해 평균 응답 시간을 **27%** 줄였습니다.
+최근에는 시뮬레이션과 경영과학을 활용한 의사결정에 관심을 두고 있습니다. 공급망에서 수요 변화에 따라 여러 재고 관리 전략을 비교하는 일이 한 예입니다.
 
 [한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표와 기술 글](https://itschrisjang.github.io/ko/writing/)
 
