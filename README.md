@@ -1,17 +1,17 @@
 # Junhwan (Chris) Jang
 
-I spent about five years building and running backend services, mostly in Java and Spring. My work ranged from e-commerce and CRM to logistics. I’ve also mentored backend developers through Codeit Sprint and spoken at SIPE about a concurrency issue I encountered in production.
+I’ve spent about five years building and maintaining backend systems for e-commerce, CRM, and logistics, primarily with Java and Spring. I also mentored developers at Codeit Sprint and gave a talk at SIPE about how I resolved a concurrency issue in production.
 
-I’m now exploring how to use simulation and operations research to compare decisions under uncertainty, with a particular interest in supply chains.
+My research interests include simulation and operations research. I’m particularly interested in how inventory policies perform when demand is uncertain.
 
 [Website](https://itschrisjang.github.io/) · [CV](https://itschrisjang.github.io/cv/) · [Publications](https://itschrisjang.github.io/publications/) · [Writing & Talks](https://itschrisjang.github.io/writing/) · [Email](mailto:qiiopasd1@gmail.com)
 
 <details>
 <summary><strong>한국어 소개</strong></summary>
 
-약 5년간 Java와 Spring을 중심으로 이커머스, CRM, 물류 서비스의 백엔드를 개발하고 운영했습니다. 코드잇 스프린트에서 백엔드 멘토로 활동했고, SIPE에서는 실제 서비스에서 겪은 동시성 문제와 해결 과정을 발표했습니다.
+약 5년간 이커머스, CRM, 물류 분야에서 주로 Java와 Spring을 사용해 백엔드 시스템을 개발하고 운영했습니다. 코드잇 스프린트에서는 개발자 멘토로 활동했고, SIPE에서는 서비스 운영 중 발생한 동시성 문제를 어떻게 해결했는지 발표했습니다.
 
-최근에는 시뮬레이션과 경영과학을 활용한 의사결정에 관심을 두고 있습니다. 공급망에서 수요 변화에 따라 여러 재고 관리 전략을 비교하는 일이 한 예입니다.
+관심 연구 분야는 시뮬레이션과 경영과학입니다. 특히 수요가 불확실할 때 재고 관리 방식에 따라 어떤 차이가 나타나는지에 관심이 있습니다.
 
 [한국어 사이트](https://itschrisjang.github.io/ko/) · [이력서](https://itschrisjang.github.io/ko/cv/) · [경력](https://itschrisjang.github.io/ko/experience/) · [발표와 기술 글](https://itschrisjang.github.io/ko/writing/)
 
