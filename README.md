@@ -41,7 +41,7 @@ My research interests include simulation and operations research. I’m particul
 | **Dongguk University** | Master’s program · Industrial and Systems Engineering | | 2027.03 |
 | **Hanyang University** | Master’s program · Computer Engineering | Incomplete | 2025.09 (entry) |
 | **Dongyang Mirae University** | Bachelor’s program · Computer Software Engineering | Graduated | 2023.03 – 2024.02 |
-| **Yong In University** | Bachelor’s program · Golf major (Division of Golf) | Incomplete | |
+| **Yong In University, College of Sports Sciences** | Bachelor’s program · Golf major (Division of Golf) | Incomplete | |
 
 
 ## Experience
